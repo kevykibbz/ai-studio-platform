@@ -1,0 +1,18 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon -->
+  <circle cx="25" cy="25" r="20" fill="#6366F1"/>
+  <circle cx="25" cy="25" r="12" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="25" cy="25" r="8" fill="#050510"/>
+  <circle cx="25" cy="25" r="3" fill="#A5B4FC"/>
+  
+  <!-- VisionForge Text -->
+  <text x="55" y="33" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">
+    VisionForge
+  </text>
+  
+  <!-- AI Badge -->
+  <rect x="162" y="18" width="32" height="18" rx="9" fill="#6366F1" opacity="0.8"/>
+  <text x="170" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">
+    AI
+  </text>
+</svg>

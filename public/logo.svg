@@ -1,0 +1,42 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="256" fill="#6366F1"/>
+  
+  <!-- Abstract AI/Vision Symbol -->
+  <g transform="translate(256, 256)">
+    <!-- Center Eye/Vision Element -->
+    <circle cx="0" cy="0" r="80" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="0" cy="0" r="50" fill="#050510"/>
+    <circle cx="0" cy="0" r="20" fill="#A5B4FC"/>
+    
+    <!-- Orbital Rings -->
+    <circle cx="0" cy="0" r="120" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.6"/>
+    <circle cx="0" cy="0" r="160" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.4"/>
+    
+    <!-- AI Network Nodes -->
+    <circle cx="0" cy="-140" r="12" fill="#FFFFFF"/>
+    <circle cx="121" cy="-70" r="12" fill="#FFFFFF"/>
+    <circle cx="121" cy="70" r="12" fill="#FFFFFF"/>
+    <circle cx="0" cy="140" r="12" fill="#FFFFFF"/>
+    <circle cx="-121" cy="70" r="12" fill="#FFFFFF"/>
+    <circle cx="-121" cy="-70" r="12" fill="#FFFFFF"/>
+    
+    <!-- Connecting Lines -->
+    <line x1="0" y1="-80" x2="0" y2="-140" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+    <line x1="69" y1="-40" x2="121" y2="-70" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+    <line x1="69" y1="40" x2="121" y2="70" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+    <line x1="0" y1="80" x2="0" y2="140" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+    <line x1="-69" y1="40" x2="-121" y2="70" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+    <line x1="-69" y1="-40" x2="-121" y2="-70" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  </g>
+  
+  <!-- Accent Glow -->
+  <circle cx="256" cy="256" r="200" fill="url(#glow)" opacity="0.3"/>
+  
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
